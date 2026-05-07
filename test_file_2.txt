@@ -1,0 +1,11 @@
+This is a sample document for testing the DDAS platform.
+
+It has content that will be used to test:
+1. Document upload capability
+2. Exact match duplicate finding
+3. Semantic similarity matching
+
+A brown fox that moves quickly jumps above a lazy canine. This kind of sentence is often used in font and typography examples because it includes all 26 letters in the English language.
+
+Sample Document Version 1.0
+Generated for DDAS Platform Testing

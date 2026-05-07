@@ -1,0 +1,11 @@
+This is a test document for the DDAS system.
+
+It contains sample content that will be used to test:
+1. File upload functionality
+2. Exact duplicate detection
+3. Semantic similarity detection
+
+The quick brown fox jumps over the lazy dog. This sentence is commonly used in typographic examples because it contains every letter of the English alphabet.
+
+Test Document Version 1.0
+Created for DDAS Testing
